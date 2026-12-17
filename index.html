@@ -218,7 +218,12 @@
   <div class="pv-tip">点击空白处或按 ESC 收起照片</div>
 </div>
 
-<script type="module" src="./app.js"></script>
+<script type="module">
+import * as THREE from 'https://fastly.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+window.__THREE__ = THREE;
+</script>
+<script defer src="./app_a.js"></script>
+<script defer src="./app_b.js"></script>
 
 <script>
   setTimeout(function () {
